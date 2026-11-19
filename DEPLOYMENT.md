@@ -6,9 +6,7 @@ It follows the blessed TinyCloud deployment shape:
 - **Frontend** → Cloudflare Pages (static build).
 - **Backend** → Phala Cloud CVM, a TEE (Trusted Execution Environment).
 - **OpenKey** → the canonical public service at `https://openkey.so`.
-- **TinyCloud** → the canonical hosted node (`https://node.tinycloud.xyz`, or the
-  direct TEE endpoint `https://tee.node.tinycloud.xyz` for backend-to-node
-  traffic).
+- **TinyCloud** → the canonical hosted node (`https://node.tinycloud.xyz`; `https://tee.node.tinycloud.xyz` reaches the same node without Cloudflare).
 
 For the architecture behind these choices, see `docs/app-architecture.md` and
 the concept docs at <https://protocol.tinycloud.xyz>.

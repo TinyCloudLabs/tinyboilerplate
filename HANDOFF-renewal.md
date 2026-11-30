@@ -1,0 +1,5 @@
+Branch fix/renewal-signin-authorize, head 0fd305e6930101573ebc61526087e1d294dad211 (pushed, nothing uncommitted; this file is untracked, do not commit).
+PR: https://github.com/TinyCloudLabs/tinyboilerplate/pull/61 (draft; body source /var/tmp/renewal-workers/tinyboilerplate/pr.md).
+Done: bump to web-sdk 3.11.4 / node-sdk+sdk-core 3.11.2 / @openkey/sdk ^0.12.2; sign-in via config.openkey (iframe) in starter and notes; narrowing refusal with draft copy; real-SDK tests; rulings A-C applied; lint, format, build, tests, scaffold integration all green.
+Pending: Clarissa's live checks (popup fallback after 3 s, brand-new account provisioning, refusal message shows); Monica's wording of narrowedApprovalMessage; GO/card before undrafting; README and SPEC-manifest-and-capability-chain.md:244 still show old createAndSignIn call (docs PR).
+Next step: wait for GO or review comments on PR #61, then address them on this branch, rerun `bun run lint && bun run format:check && bun run build && bun run test && bun run test:scaffold:integration`.
